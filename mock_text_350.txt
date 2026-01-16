@@ -1,0 +1,24 @@
+{
+  "resultCode": "Success-200",
+  "resultDesc": "执行成功",
+  "mediaResultVo": {
+    "uniqueId": "text-7417782334476013570",
+    "token": "8b1yyncd3b0s13ilubvf",
+    "resultCode": "350",
+    "abilityType": "6",
+    "firstLabel": "1",
+    "secondLabel": null,
+    "svcType": "096",
+    "machineMediaResult": null,
+    "machineTextResult": {
+      "firstLabel": "1",
+      "secondLabel": null,
+      "thirdLabel": "95",
+      "matchKeyword": null,
+      "textType": 4
+    },
+    "manualAuditResult": null,
+    "matchTactic": null,
+    "extraInfo": "{}"
+  }
+}
